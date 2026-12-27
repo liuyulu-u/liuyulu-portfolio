@@ -124,6 +124,15 @@ const photos = [
     description: "捕捉整理头发时的自然侧脸，用发丝高光和留白完成一张更松弛的叙事性人像。",
   },
   {
+    key: "warm06",
+    image: "assets/images/photography/portrait-warm-06.jpg",
+    category: "portrait",
+    categoryLabel: "PORTRAIT / 暖调棚拍",
+    title: "近景情绪",
+    alt: "深棕色低明度光线中的女性近景人像",
+    description: "收紧景别并压低环境亮度，让视线与肤色成为画面中最清晰的视觉锚点。",
+  },
+  {
     key: "warm03",
     image: "assets/images/photography/portrait-warm-03.jpg",
     category: "portrait",
@@ -149,15 +158,6 @@ const photos = [
     title: "安静注视",
     alt: "暖光中托腮直视镜头的女性棚拍人像",
     description: "用正面眼神和托腮姿态建立直接交流，暖光让画面保留柔软、亲近的情绪。",
-  },
-  {
-    key: "warm06",
-    image: "assets/images/photography/portrait-warm-06.jpg",
-    category: "portrait",
-    categoryLabel: "PORTRAIT / 暖调棚拍",
-    title: "近景情绪",
-    alt: "深棕色低明度光线中的女性近景人像",
-    description: "收紧景别并压低环境亮度，让视线与肤色成为画面中最清晰的视觉锚点。",
   },
   {
     key: "warm07",
