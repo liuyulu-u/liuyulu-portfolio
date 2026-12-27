@@ -451,6 +451,11 @@ function renderPhoto(index) {
   const photo = photos[currentPhotoIndex];
   photoFull.src = photo.image;
   photoFull.alt = photo.alt;
+  photoFull.style.objectFit = "contain";
+  photoFull.style.maxWidth = "none";
+  photoFull.style.maxHeight = "none";
+  photoFull.style.width = "100%";
+  photoFull.style.height = "100%";
   photoCategoryLabel.textContent = photo.categoryLabel;
   photoTitle.textContent = photo.title;
   photoDescription.textContent = photo.description;
