@@ -1,1 +1,106 @@
-IyDliJjoo5XpnLLvvZzkvIHkuJrlk4HniYzlrqPkvKDkuI7op4bpopHorr7orqHkvZzlk4Hpm4YKCumdouWQkeS8geS4muWuo+S8oOOAgeaWsOWqkuS9k+WGheWuueS4juinhumikeiuvuiuoeWyl+S9jeeahOWNlemhteaxguiBjOS9nOWTgembhuOAgumhtemdouS9v+eUqOecn+WunumhueebruaIkOeJh+S4juaRhOW9seS9nOWTge+8jOimhuebluS8geS4mumhueebrumVv+eJh+OAgeaKlumfs+WVhuS4muefreinhumikeOAgUFJIOWKqOeUu+WSjOmdmeaAgeaRhOW9seOAggoK5YWs572R5L2c5ZOB6ZuG77yaaHR0cHM6Ly9saXV5dWx1LXUuZ2l0aHViLmlvL2xpdXl1bHUtcG9ydGZvbGlvLwoKIyMg5bey5YaZ5YWl55qE5rGC6IGM5L+h5oGvCgotIOWnk+WQje+8muWImOijlemcsgotIOaxguiBjOaWueWQke+8muS8geS4muWTgeeJjOWuo+S8oCAvIOaWsOWqkuS9k+WGheWuuSAvIOinhumikeiuvuiuoQotIOaVmeiCsuiDjOaZr++8muays+a1t+Wkp+WtpiDCtyDlub/mkq3nlLXop4blraYgwrcg5YWo5pel5Yi25pys56eR77yIMjAyMuKAlDIwMjbvvIkKLSDnm67moIfln47luILvvJrph43luoYgLyDmna3lt54KLSDpgq7nrrHvvJpsaXV5dWx1MUBmb3htYWlsLmNvbQotIOeUteivne+8mjE4MzIzMjA0NzgwCi0g5b6u5L+h77yabHlsMDcxNjIyCi0g54af57uD5bel5YW377yaUHJlbWllcmUgUHJv44CBRGFWaW5jaSBSZXNvbHZl44CB5Ymq5pig44CBUGhvdG9zaG9w44CBTGlnaHRyb29tCi0gQUkg5bel5YW377ya5Y2z5qKm44CB5Y+v54G144CBTWlkam91cm5leeOAgUNvbWZ5VUnjgIFDb2RleAotIOivreiogOivgeS5pu+8muWkp+WtpuiLseivrSBDRVQtNuOAgeaZrumAmuivneS6jOe6p+eUsuetiQotIOe0r+iuoeWPguS4juS6pOS7mO+8mjEwKyDpg6jplb/niYfjgIExMDAwKyDmnaHns7vliJfnn63op4bpopEKCiMjIOWxpeWOhuadv+WdlwoKLSAyMDI2LjA34oCU6Iez5LuK77ya5YyX5Lqs5pif55WF572R57uc56eR5oqA5pyJ6ZmQ5YWs5Y+477yI6YeN5bqG77yJ77yM5YWo6IGM77yM5pWI5p6c5bm/5ZGK6KeG6aKR5Yi25L2cCi0gMjAyNS4wNeKAlDIwMjUuMDnvvJrkvJfog73ogZTlkIjmlbDlrZfmioDmnK/mnInpmZDlhazlj7jvvIzmlrDlqpLkvZPov5DokKUKLSAyMDI0LjEy4oCUMjAyNS4wNO+8muiJvuW+t+WFi+aWr+eUteWtkOaciemZkOWFrOWPuO+8jOWIm+aEj+inhumikeWItuS9nAotIDIwMjIuMDnigJQyMDI2LjA277ya5rKz5rW35aSn5a2m77yM5bm/5pKt55S16KeG5a2m5pys56eRCi0gMjAyNC4wNeKAlDIwMjUuMTLvvJpBSSDono3lkIjlnovlvbHlg4/lt6XkvZzlrqTvvIzoh6rnlLHpobnnm67vvIzpobnnm67otJ/otKPkuroKLSDpobnnm67miJDmnpzvvJo0IOmhuemrmOagoSBNT09DIOinhumikeOAgTUg5Liq5LyB5Lia5Yid5Yib5Zui6Zif5a6j5Lyg54mH44CBMSDpobnlk4HniYzlvaLosaHlrqPkvKDniYcKCiMjIOmhtemdouWGheWuuQoKIyMjIOS8geS4mumhueebrueJhwoKLSDjgIrmmbrmsLTmnLrlmajkurrjgIvvvJrnrZbliJLjgIHmi43mkYTjgIHliarovpHjgIHljIXoo4XjgIHosIPoibIKLSDjgIrlm77op5Llhb3jgIvvvJrnrZbliJLjgIHmi43mkYTjgIHliarovpHjgIHljIXoo4XjgIHosIPoibIKLSDnlKjpgJTvvJrlhazkvJflj7fkvKDmkq3jgIHkvIHkuJrlhoXpg6jlrqPkvKAKCiMjIyDmipbpn7PllYbkuJrnn63op4bpopEKCi0gOeaciOS6p+WTgeW8lea1geezu+WIl++8muaVtOe7hDEw5p2h77yM54us56uL5a6M5oiQ5YWo5rWB56iLCi0gMTDmnIjluLjop4TluKbotKflpZfppJDvvJrmlbTnu4Q15p2h77yM54us56uL5a6M5oiQ5YWo5rWB56iLCi0g5LiA5rG95oKm5oSPMDjnnJ/kurrlj6Pmkq0KLSDplb/ln47mrKfmi4k1UExVU+S6p+WTgeWKn+iDveefreinhumikQoKIyMjIEFJIOWIm+aEjwoKLSDjgIrmo67mnpfpgq7lt67jgIvkuKrkurogQUkg5Yqo55S755+t54mHCi0g6ISa5pys5Y+C5LiO44CB5Y2z5qKm5LiO5Y+v54G155Sf5oiQ44CB5Ymq6L6R44CB6YWN6Z+z44CB5Lit6Iux5Y+M6K+t5a2X5bmVCgojIyMg5pGE5b2x5L2c5ZOBCgotIOaaluiwg+ajmuaLjeOAgeiBjOS4muiCluWDj+S4juinkuiJsumAoOWei++8mjEw5bygCi0g5bel5Lia6aOO5a6k5YaF56m66Ze077yaNeW8oAotIOavleS4muWGmeecn++8mjPlvKAKLSDlhbExOOW8oO+8jOmHh+eUqOWNleihjOaoquWQkeeUu+W7iuWxleekuu+8jOaUr+aMgeW3puWPs+aMiemSruOAgeinpuaOp+adv+aIluaJi+acuua7keWKqOa1j+iniAotIOaUr+aMgeWIhuexu+etm+mAieOAgeWkp+Wbvuafpeeci+OAgeS4iuS4gOW8oC/kuIvkuIDlvKDlkozplK7nm5jmlrnlkJHplK7liIfmjaIKCiMjIOaWh+S7tue7k+aehAoKYGBgdGV4dAppbmRleC5odG1sICAgICAgICAgICAgICAgICAg6aG16Z2i5YaF5a65CnN0eWxlcy5jc3MgICAgICAgICAgICAgICAgICDpobXpnaLkuI7miZPljbDmoLflvI8Kc2NyaXB0LmpzICAgICAgICAgICAgICAgICAgIOS9nOWTgei1hOaWmeOAgeetm+mAieOAgeinhumikeW8ueeql+S4juS6pOS6kgpwcmV2aWV3LXNlcnZlci5qcyAgICAgICAgICAg5pSv5oyBIFJhbmdlIOivt+axgueahOacrOWcsOmihOiniOacjeWKoeWZqAphc3NldHMvdmlkZW9zLyAgICAgICAgICAgICAg5Y6L57yp5ZCO55qE572R6aG15pKt5pS+54mI6KeG6aKRCmFzc2V0cy9pbWFnZXMvcHJvamVjdHMvICAgICDlr7nlupTop4bpopHlsIHpnaIKYXNzZXRzL2ltYWdlcy9waG90b2dyYXBoeS8gIOWOi+e8qeWQjueahDE45byg5pGE5b2x5L2c5ZOBCmFzc2V0cy9kb2N1bWVudHMvICAgICAgICAgICDlhoXltYzkvZzlk4Hpm4bpk77mjqXnmoTmmpbmqZnoibLnroDljoYgUERGCmBgYAoK5Y6f5aeL6KeG6aKR5ZKM5pGE5b2x5paH5Lu25pyq6KKr5L+u5pS544CC572R56uZ5L2/55So55qE5piv5Y+m5aSW55Sf5oiQ55qE572R6aG16L276YeP54mI5pys77yM6KeG6aKR5L+d55WZ5a6M5pW05pe26ZW/5LiO6Z+z6aKR77yM5pa55L6/55u05o6l5pKt5pS+44CCCgojIyDmnKzlnLDpooTop4gKCuinhumikeaSreaUvumcgOimgeacjeWKoeWZqOaUr+aMgeWIhuauteWKoOi9ve+8jOW7uuiuruWcqOmhueebruebruW9lei/kOihjO+8mgoKYGBgcG93ZXJzaGVsbApub2RlIHByZXZpZXctc2VydmVyLmpzCmBgYAoK54S25ZCO6K6/6Zeu77yaCgpgYGB0ZXh0Cmh0dHA6Ly8xMjcuMC4wLjE6ODA4MApgYGAKCiMjIOS/ruaUueS9nOWTgQoKMS4g5pu/5o2iIGBhc3NldHMvdmlkZW9zL2Ag5Lit5a+55bqU55qEIE1QNCDmlofku7bjgIIKMi4g5pu/5o2iIGBhc3NldHMvaW1hZ2VzL3Byb2plY3RzL2Ag5oiWIGBhc3NldHMvaW1hZ2VzL3Bob3RvZ3JhcGh5L2Ag5Lit5a+55bqU55qE5Zu+54mH44CCCjMuIOWcqCBgc2NyaXB0LmpzYCDpobbpg6jnmoQgYHByb2plY3RzYCDlkowgYHBob3Rvc2Ag5a+56LGh5Lit5L+u5pS55qCH6aKY44CB6IGM6LSj44CB6K+05piO5ZKM5qCH562+44CCCjQuIOWcqCBgaW5kZXguaHRtbGAg5Lit5ZCM5q2l5L+u5pS55L2c5ZOB5Y2h54mH5qCH6aKY44CB5pe26ZW/5ZKM6K+05piO44CCCgojIyDlip/og70KCi0gNyDkuKrnnJ/lrp7miJDniYfmkq3mlL7lhaXlj6MKLSDkvIHkuJrniYfjgIHllYbkuJrnn63op4bpopHjgIFBSSDliJvmhI/nrZvpgIkKLSDljp/kvZzop4bpopHlvLnnqpfmkq3mlL7kuI7pobnnm67or7TmmI4KLSDmkq3mlL7mjqfku7bpmpDol4/kuIvovb3jgIHnlLvkuK3nlLvjgIHov5znqIvmkq3mlL7lkozlgI3pgJ/lhaXlj6PvvIzlubbnpoHnlKjlj7PplK7lj4rmi5bmi73kv53lrZgKLSAxOOW8oOaRhOW9seaoquWQkeeUu+W7iuOAgeWIhuexu+etm+mAieWSjOWFqOWxj+eBr+eusQotIOaRhOW9seeBr+euseaUr+aMgeS4iuS4gOW8oOOAgeS4i+S4gOW8oOWSjOmUruebmOaWueWQkemUrgotIOaJi+acuuerr+WTjeW6lOW8j+W4g+WxgOWSjOeLrOeri+WvvOiIqgotIOWujOaVtOWxpeWOhuOAgeaxguiBjOaWueWQkeWSjOiBlOezu+aWueW8jwotIOmmlumhteaMiemSruebtOaOpeS4i+i9veaaluapmeiJsueugOWOhiBQREYKLSDop4bpopEgSFRUUCBSYW5nZSDliIbmrrXliqDovb0KLSDplK7nm5jmk43kvZzjgIHlh4/lsJHliqjmgIHmlYjmnpzlkozln7rnoYDml6Dpmpznoo3mlK/mjIEK
+# 刘裕露｜企业品牌宣传与视频设计作品集
+
+面向企业宣传、新媒体内容与视频设计岗位的单页求职作品集。页面使用真实项目成片与摄影作品，覆盖企业项目长片、抖音商业短视频、AI 动画和静态摄影。
+
+公网作品集：https://liuyulu-u.github.io/liuyulu-portfolio/
+
+## 已写入的求职信息
+
+- 姓名：刘裕露
+- 求职方向：企业品牌宣传 / 新媒体内容 / 视频设计
+- 教育背景：河海大学 · 广播电视学 · 全日制本科（2022—2026）
+- 目标城市：重庆 / 杭州
+- 邮箱：liuyulu1@foxmail.com
+- 电话：18323204780
+- 微信：lyl071622
+- 熟练工具：Premiere Pro、DaVinci Resolve、剪映、Photoshop、Lightroom
+- AI 工具：即梦、可灵、Midjourney、ComfyUI、Codex
+- 语言证书：大学英语 CET-6、普通话二级甲等
+- 累计参与交付：10+ 部长片、1000+ 条系列短视频
+
+## 履历板块
+
+- 2026.07—至今：北京星畅网络科技有限公司（重庆），全职，效果广告视频制作
+- 2025.05—2025.09：众能联合数字技术有限公司，新媒体运营
+- 2024.12—2025.04：艾德克斯电子有限公司，创意视频制作
+- 2022.09—2026.06：河海大学，广播电视学本科
+- 2024.05—2025.12：AI 融合型影像工作室，自由项目，项目负责人
+- 项目成果：4 项高校 MOOC 视频、5 个企业初创团队宣传片、1 项品牌形象宣传片
+
+## 页面内容
+
+### 企业项目片
+
+- 《智水机器人》：策划、拍摄、剪辑、包装、调色
+- 《图角兽》：策划、拍摄、剪辑、包装、调色
+- 用途：公众号传播、企业内部宣传
+
+### 抖音商业短视频
+
+- 9月产品引流系列：整组10条，独立完成全流程
+- 10月常规带货套餐：整组5条，独立完成全流程
+- 一汽悦意08真人口播
+- 长城欧拉5PLUS产品功能短视频
+
+### AI 创意
+
+- 《森林邮差》个人 AI 动画短片
+- 脚本参与、即梦与可灵生成、剪辑、配音、中英双语字幕
+
+### 摄影作品
+
+- 暖调棚拍、职业肖像与角色造型：10张
+- 工业风室内空间：5张
+- 毕业写真：3张
+- 共18张，采用单行横向画廊展示，支持左右按钮、触控板或手机滑动浏览
+- 支持分类筛选、大图查看、上一张/下一张和键盘方向键切换
+
+## 文件结构
+
+```text
+index.html                  页面内容
+styles.css                  页面与打印样式
+script.js                   作品资料、筛选、视频弹窗与交互
+preview-server.js           支持 Range 请求的本地预览服务器
+assets/videos/              压缩后的网页播放版视频
+assets/images/projects/     对应视频封面
+assets/images/photography/  压缩后的18张摄影作品
+assets/documents/           内嵌作品集链接的暖橙色简历 PDF
+```
+
+原始视频和摄影文件未被修改。网站使用的是另外生成的网页轻量版本，视频保留完整时长与音频，方便直接播放。
+
+## 本地预览
+
+视频播放需要服务器支持分段加载，建议在项目目录运行：
+
+```powershell
+node preview-server.js
+```
+
+然后访问：
+
+```text
+http://127.0.0.1:8080
+```
+
+## 修改作品
+
+1. 替换 `assets/videos/` 中对应的 MP4 文件。
+2. 替换 `assets/images/projects/` 或 `assets/images/photography/` 中对应的图片。
+3. 在 `script.js` 顶部的 `projects` 和 `photos` 对象中修改标题、职责、说明和标签。
+4. 在 `index.html` 中同步修改作品卡片标题、时长和说明。
+
+## 功能
+
+- 7 个真实成片播放入口
+- 企业片、商业短视频、AI 创意筛选
+- 原作视频弹窗播放与项目说明
+- 播放控件隐藏下载、画中画、远程播放和倍速入口，并禁用右键及拖拽保存
+- 18张摄影横向画廊、分类筛选和全屏灯箱
+- 摄影灯箱支持上一张、下一张和键盘方向键
+- 手机端响应式布局和独立导航
+- 完整履历、求职方向和联系方式
+- 首页按钮直接下载暖橙色简历 PDF
+- 视频 HTTP Range 分段加载
+- 键盘操作、减少动态效果和基础无障碍支持
