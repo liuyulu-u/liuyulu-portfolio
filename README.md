@@ -2,6 +2,8 @@
 
 面向企业宣传、新媒体内容与视频设计岗位的单页求职作品集。页面使用真实项目成片与摄影作品，覆盖企业项目长片、抖音商业短视频、AI 动画和静态摄影。
 
+公网作品集：https://liuyulu-u.github.io/liuyulu-portfolio/
+
 ## 已写入的求职信息
 
 - 姓名：刘裕露
@@ -63,7 +65,7 @@ preview-server.js           支持 Range 请求的本地预览服务器
 assets/videos/              压缩后的网页播放版视频
 assets/images/projects/     对应视频封面
 assets/images/photography/  压缩后的18张摄影作品
-assets/documents/           可直接下载的暖橙色简历 PDF
+assets/documents/           内嵌作品集链接的暖橙色简历 PDF
 ```
 
 原始视频和摄影文件未被修改。网站使用的是另外生成的网页轻量版本，视频保留完整时长与音频，方便直接播放。
