@@ -15,6 +15,7 @@ const contentTypes = {
   ".webp": "image/webp",
   ".mp4": "video/mp4",
   ".pdf": "application/pdf",
+  ".woff2": "font/woff2",
 };
 
 function resolveFile(requestUrl) {
